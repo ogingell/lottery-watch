@@ -1,7 +1,7 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-11-30T00:07:09.193Z",
- "updated": "2026-11-27",
+ "fetchedAt": "2026-11-30T19:04:19.447Z",
+ "updated": "2026-11-30",
  "cards": [
   {
    "id": "1510",
@@ -66,7 +66,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 18876,
-   "topLeft": 3543,
+   "topLeft": 3422,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -150,7 +150,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 11548,
-   "topLeft": 1557,
+   "topLeft": 1552,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -248,7 +248,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 2909,
-   "topLeft": 660,
+   "topLeft": 652,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -318,7 +318,7 @@
    "price": 1,
    "topPrize": 10,
    "topTotal": 189777,
-   "topLeft": 25840,
+   "topLeft": 25513,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -360,7 +360,7 @@
    "price": 5,
    "topPrize": 1000,
    "topTotal": 9031,
-   "topLeft": 4679,
+   "topLeft": 4670,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -472,7 +472,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 3793,
-   "topLeft": 3075,
+   "topLeft": 3033,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -528,7 +528,7 @@
    "price": 10,
    "topPrize": 4000000,
    "topTotal": 6,
-   "topLeft": 4,
+   "topLeft": 3,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -949,12 +949,6 @@
      "no": 3178,
      "date": "2026-06-06T18:45:00.000Z",
      "jackpot": 12000000,
-     "winners": null
-    },
-    {
-     "no": 3177,
-     "date": "2026-06-03T19:00:00.000Z",
-     "jackpot": 5027399,
      "winners": null
     }
    ]
@@ -2288,12 +2282,6 @@
     {
      "no": 3178,
      "date": "2026-06-06T18:45:00.000Z",
-     "jackpot": 350000,
-     "winners": null
-    },
-    {
-     "no": 3177,
-     "date": "2026-06-03T19:00:00.000Z",
      "jackpot": 350000,
      "winners": null
     }
