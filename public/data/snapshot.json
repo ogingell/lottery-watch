@@ -1,6 +1,6 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-12-05T15:33:13.565Z",
+ "fetchedAt": "2026-12-05T23:59:55.677Z",
  "updated": "2026-12-04",
  "cards": [
   {
@@ -630,13 +630,13 @@
    "top": "Match 6",
    "matrix": "6 from 59",
    "latest": {
-    "no": 3229,
-    "date": "2026-12-02T20:00:00.000Z",
-    "jackpot": 2000000,
+    "no": 3230,
+    "date": "2026-12-05T20:00:00.000Z",
+    "jackpot": 3454073,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 1,
+   "drawsWaited": 2,
    "lastWin": {
     "no": 3228,
     "date": "2026-11-28T20:00:00.000Z",
@@ -645,6 +645,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 3230,
+     "date": "2026-12-05T20:00:00.000Z",
+     "jackpot": 3454073,
+     "winners": 0
+    },
     {
      "no": 3229,
      "date": "2026-12-02T20:00:00.000Z",
@@ -1620,12 +1626,6 @@
      "date": "2026-06-11T19:00:00.000Z",
      "jackpot": null,
      "winners": null
-    },
-    {
-     "no": 755,
-     "date": "2026-06-08T19:00:00.000Z",
-     "jackpot": null,
-     "winners": null
     }
    ]
   },
@@ -1638,13 +1638,13 @@
    "top": "Match 5 + Thunderball",
    "matrix": "5 from 39 + 1 from 14",
    "latest": {
-    "no": 4020,
-    "date": "2026-12-04T20:00:00.000Z",
+    "no": 4021,
+    "date": "2026-12-05T20:15:00.000Z",
     "jackpot": 500000,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 1,
+   "drawsWaited": 2,
    "lastWin": {
     "no": 4019,
     "date": "2026-12-02T20:15:00.000Z",
@@ -1653,6 +1653,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 4021,
+     "date": "2026-12-05T20:15:00.000Z",
+     "jackpot": 500000,
+     "winners": 0
+    },
     {
      "no": 4020,
      "date": "2026-12-04T20:00:00.000Z",
@@ -1958,12 +1964,6 @@
      "date": "2026-09-08T19:00:00.000Z",
      "jackpot": 500000,
      "winners": null
-    },
-    {
-     "no": 3969,
-     "date": "2026-09-05T19:15:00.000Z",
-     "jackpot": 500000,
-     "winners": null
     }
    ]
   },
@@ -1976,13 +1976,13 @@
    "top": "Pick 5, match 5",
    "matrix": "5 picked from 59",
    "latest": {
-    "no": 3229,
-    "date": "2026-12-02T20:00:00.000Z",
+    "no": 3230,
+    "date": "2026-12-05T20:00:00.000Z",
     "jackpot": 175000,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 7,
+   "drawsWaited": 8,
    "lastWin": {
     "no": 3222,
     "date": "2026-11-07T20:00:00.000Z",
@@ -1991,6 +1991,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 3230,
+     "date": "2026-12-05T20:00:00.000Z",
+     "jackpot": 175000,
+     "winners": 0
+    },
     {
      "no": 3229,
      "date": "2026-12-02T20:00:00.000Z",
