@@ -1,6 +1,6 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-12-05T23:59:55.677Z",
+ "fetchedAt": "2026-12-06T15:36:44.637Z",
  "updated": "2026-12-04",
  "cards": [
   {
@@ -2647,13 +2647,13 @@
    "top": "Match 5 + Powerball",
    "matrix": "5 from 69 + 1 from 26",
    "latest": {
-    "no": 58,
-    "date": "2026-12-03T02:59:00.000Z",
-    "jackpot": 41878559,
+    "no": 59,
+    "date": "2026-12-06T02:59:00.000Z",
+    "jackpot": 52785502,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 5,
+   "drawsWaited": 6,
    "lastWin": {
     "no": 53,
     "date": "2026-11-22T02:59:00.000Z",
@@ -2662,6 +2662,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 59,
+     "date": "2026-12-06T02:59:00.000Z",
+     "jackpot": 52785502,
+     "winners": 0
+    },
     {
      "no": 58,
      "date": "2026-12-03T02:59:00.000Z",
@@ -2966,12 +2972,6 @@
      "no": 8,
      "date": "2026-08-09T01:59:00.000Z",
      "jackpot": 451322986,
-     "winners": null
-    },
-    {
-     "no": 7,
-     "date": "2026-08-06T01:59:00.000Z",
-     "jackpot": 419954399,
      "winners": null
     }
    ]
