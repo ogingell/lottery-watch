@@ -1,6 +1,6 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-12-06T15:36:44.637Z",
+ "fetchedAt": "2026-12-07T00:10:56.212Z",
  "updated": "2026-12-04",
  "cards": [
   {
@@ -1287,12 +1287,6 @@
      "no": 1954,
      "date": "2026-06-12T19:45:00.000Z",
      "jackpot": 14677800,
-     "winners": null
-    },
-    {
-     "no": 1953,
-     "date": "2026-06-09T19:45:00.000Z",
-     "jackpot": 151098760,
      "winners": null
     }
    ]
@@ -2627,12 +2621,6 @@
     {
      "no": 1954,
      "date": "2026-06-12T19:45:00.000Z",
-     "jackpot": 1000000,
-     "winners": null
-    },
-    {
-     "no": 1953,
-     "date": "2026-06-09T19:45:00.000Z",
      "jackpot": 1000000,
      "winners": null
     }
