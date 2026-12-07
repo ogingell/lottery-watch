@@ -1,7 +1,7 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-12-07T00:10:56.212Z",
- "updated": "2026-12-04",
+ "fetchedAt": "2026-12-07T19:10:28.758Z",
+ "updated": "2026-12-07",
  "cards": [
   {
    "id": "1510",
@@ -66,7 +66,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 18876,
-   "topLeft": 3240,
+   "topLeft": 3108,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -150,7 +150,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 11548,
-   "topLeft": 1547,
+   "topLeft": 1543,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -248,7 +248,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 2909,
-   "topLeft": 643,
+   "topLeft": 638,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -318,7 +318,7 @@
    "price": 1,
    "topPrize": 10,
    "topTotal": 189777,
-   "topLeft": 25092,
+   "topLeft": 24754,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -360,7 +360,7 @@
    "price": 5,
    "topPrize": 1000,
    "topTotal": 9031,
-   "topLeft": 4633,
+   "topLeft": 4624,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -472,7 +472,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 3793,
-   "topLeft": 2996,
+   "topLeft": 2963,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -618,6 +618,34 @@
    "claimBy": "2028-08-03",
    "image": "https://assets.national-lottery.co.uk/dam/jcr:3c8543d1-963a-4cc1-8a06-91e5794e20ec/carsandcash-1508.baeca7d1c3091267a9a1297b241b5db2.jpg",
    "procedures": "7fd0fc82-1d69-458a-83fe-c75cbfed69c9"
+  },
+  {
+   "id": "1536",
+   "gameNo": 1536,
+   "name": "Who Wants To Be A Millionaire",
+   "price": 5,
+   "topPrize": 1000000,
+   "topTotal": 4,
+   "topLeft": 4,
+   "isNew": false,
+   "closes": "2028-08-02",
+   "claimBy": "2028-08-03",
+   "image": "https://assets.national-lottery.co.uk/dam/jcr:2ab6b258-5cab-46fc-b027-a5823f1c98bf/whowantstobeamillionaire-1536.a9d8909642774f824de70d6d7c13c71b.jpg",
+   "procedures": "f289ebaa-cb6a-4dea-a322-4fdad6f3b0ea"
+  },
+  {
+   "id": "1534",
+   "gameNo": 1534,
+   "name": "£20 Million Showdown",
+   "price": 2,
+   "topPrize": 50000,
+   "topTotal": 5,
+   "topLeft": 5,
+   "isNew": false,
+   "closes": "2028-08-02",
+   "claimBy": "2028-08-03",
+   "image": "https://assets.national-lottery.co.uk/dam/jcr:60eb1149-5f9a-4906-87a5-216b517135e5/20millionshowdown-1534.1be2fe5792c7fd5f6400085afe035d92.jpg",
+   "procedures": "1f75c830-982d-4279-94f6-6c1d9daaeae0"
   }
  ],
  "draws": [
@@ -949,12 +977,6 @@
      "no": 3180,
      "date": "2026-06-13T19:00:00.000Z",
      "jackpot": 3681650,
-     "winners": null
-    },
-    {
-     "no": 3179,
-     "date": "2026-06-10T19:00:00.000Z",
-     "jackpot": 2000000,
      "winners": null
     }
    ]
@@ -2288,12 +2310,6 @@
     {
      "no": 3180,
      "date": "2026-06-13T19:00:00.000Z",
-     "jackpot": 175000,
-     "winners": null
-    },
-    {
-     "no": 3179,
-     "date": "2026-06-10T19:00:00.000Z",
      "jackpot": 175000,
      "winners": null
     }
