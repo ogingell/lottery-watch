@@ -1,7 +1,7 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-12-07T19:10:28.758Z",
- "updated": "2026-12-07",
+ "fetchedAt": "2026-12-08T18:15:05.657Z",
+ "updated": "2026-12-08",
  "cards": [
   {
    "id": "1510",
@@ -66,7 +66,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 18876,
-   "topLeft": 3108,
+   "topLeft": 3051,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -150,7 +150,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 11548,
-   "topLeft": 1543,
+   "topLeft": 1541,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -248,7 +248,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 2909,
-   "topLeft": 638,
+   "topLeft": 635,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -318,7 +318,7 @@
    "price": 1,
    "topPrize": 10,
    "topTotal": 189777,
-   "topLeft": 24754,
+   "topLeft": 24666,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -360,7 +360,7 @@
    "price": 5,
    "topPrize": 1000,
    "topTotal": 9031,
-   "topLeft": 4624,
+   "topLeft": 4606,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -472,7 +472,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 3793,
-   "topLeft": 2963,
+   "topLeft": 2951,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -1322,13 +1322,13 @@
    "top": "Match 5 + Life Ball",
    "matrix": "5 from 47 + 1 from 10",
    "latest": {
-    "no": 806,
-    "date": "2026-12-03T20:00:00.000Z",
+    "no": 807,
+    "date": "2026-12-07T20:00:00.000Z",
     "jackpot": null,
     "prizeText": "£10,000 every month for 30 years",
     "winners": 0
    },
-   "drawsWaited": 1,
+   "drawsWaited": 2,
    "lastWin": {
     "no": 805,
     "date": "2026-11-30T20:00:00.000Z",
@@ -1337,6 +1337,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 807,
+     "date": "2026-12-07T20:00:00.000Z",
+     "jackpot": null,
+     "winners": 0
+    },
     {
      "no": 806,
      "date": "2026-12-03T20:00:00.000Z",
@@ -2651,13 +2657,13 @@
    "top": "Match 5 + Powerball",
    "matrix": "5 from 69 + 1 from 26",
    "latest": {
-    "no": 59,
-    "date": "2026-12-06T02:59:00.000Z",
-    "jackpot": 52785502,
+    "no": 60,
+    "date": "2026-12-08T02:59:00.000Z",
+    "jackpot": 60141277,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 6,
+   "drawsWaited": 7,
    "lastWin": {
     "no": 53,
     "date": "2026-11-22T02:59:00.000Z",
@@ -2666,6 +2672,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 60,
+     "date": "2026-12-08T02:59:00.000Z",
+     "jackpot": 60141277,
+     "winners": 0
+    },
     {
      "no": 59,
      "date": "2026-12-06T02:59:00.000Z",
@@ -2970,12 +2982,6 @@
      "no": 9,
      "date": "2026-08-11T01:59:00.000Z",
      "jackpot": 485428762,
-     "winners": null
-    },
-    {
-     "no": 8,
-     "date": "2026-08-09T01:59:00.000Z",
-     "jackpot": 451322986,
      "winners": null
     }
    ]
