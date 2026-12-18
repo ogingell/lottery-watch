@@ -1,7 +1,7 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-12-18T12:38:00.306Z",
- "updated": "2026-12-17",
+ "fetchedAt": "2026-12-18T21:55:25.921Z",
+ "updated": "2026-12-18",
  "cards": [
   {
    "id": "1510",
@@ -66,7 +66,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 18876,
-   "topLeft": 2626,
+   "topLeft": 2575,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -150,7 +150,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 11548,
-   "topLeft": 1536,
+   "topLeft": 1535,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -248,7 +248,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 2909,
-   "topLeft": 613,
+   "topLeft": 612,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -262,7 +262,7 @@
    "price": 2,
    "topPrize": 100000,
    "topTotal": 4,
-   "topLeft": 2,
+   "topLeft": 1,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -318,7 +318,7 @@
    "price": 1,
    "topPrize": 10,
    "topTotal": 189777,
-   "topLeft": 23795,
+   "topLeft": 23700,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -360,7 +360,7 @@
    "price": 5,
    "topPrize": 1000,
    "topTotal": 9031,
-   "topLeft": 4549,
+   "topLeft": 4547,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -472,7 +472,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 3793,
-   "topLeft": 2854,
+   "topLeft": 2840,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -990,13 +990,13 @@
    "top": "Match 5 + 2 Lucky Stars",
    "matrix": "5 from 50 + 2 from 12",
    "latest": {
-    "no": 2007,
-    "date": "2026-12-15T20:45:00.000Z",
-    "jackpot": 14266400,
+    "no": 2008,
+    "date": "2026-12-18T20:45:00.000Z",
+    "jackpot": 24467492,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 1,
+   "drawsWaited": 2,
    "lastWin": {
     "no": 2006,
     "date": "2026-12-11T20:45:00.000Z",
@@ -1005,6 +1005,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 2008,
+     "date": "2026-12-18T20:45:00.000Z",
+     "jackpot": 24467492,
+     "winners": 0
+    },
     {
      "no": 2007,
      "date": "2026-12-15T20:45:00.000Z",
@@ -1660,13 +1666,13 @@
    "top": "Match 5 + Thunderball",
    "matrix": "5 from 39 + 1 from 14",
    "latest": {
-    "no": 4027,
-    "date": "2026-12-16T20:15:00.000Z",
+    "no": 4028,
+    "date": "2026-12-18T20:00:00.000Z",
     "jackpot": 500000,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 8,
+   "drawsWaited": 9,
    "lastWin": {
     "no": 4019,
     "date": "2026-12-02T20:15:00.000Z",
@@ -1675,6 +1681,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 4028,
+     "date": "2026-12-18T20:00:00.000Z",
+     "jackpot": 500000,
+     "winners": 0
+    },
     {
      "no": 4027,
      "date": "2026-12-16T20:15:00.000Z",
@@ -1978,12 +1990,6 @@
     {
      "no": 3977,
      "date": "2026-09-19T19:15:00.000Z",
-     "jackpot": 500000,
-     "winners": null
-    },
-    {
-     "no": 3976,
-     "date": "2026-09-18T19:00:00.000Z",
      "jackpot": 500000,
      "winners": null
     }
@@ -2330,8 +2336,8 @@
    "top": "Pick 5, match 5",
    "matrix": "5 picked from 50",
    "latest": {
-    "no": 2007,
-    "date": "2026-12-15T20:45:00.000Z",
+    "no": 2008,
+    "date": "2026-12-18T20:45:00.000Z",
     "jackpot": 1000000,
     "prizeText": null,
     "winners": 0
@@ -2340,6 +2346,12 @@
    "lastWin": null,
    "lookback": 48,
    "draws": [
+    {
+     "no": 2008,
+     "date": "2026-12-18T20:45:00.000Z",
+     "jackpot": 1000000,
+     "winners": 0
+    },
     {
      "no": 2007,
      "date": "2026-12-15T20:45:00.000Z",
@@ -2626,7 +2638,7 @@
      "no": 1960,
      "date": "2026-07-03T19:45:00.000Z",
      "jackpot": 1000000,
-     "winners": 0
+     "winners": null
     },
     {
      "no": 1959,
