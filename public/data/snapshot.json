@@ -1,7 +1,7 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2026-12-22T00:29:56.060Z",
- "updated": "2026-12-21",
+ "fetchedAt": "2026-12-22T13:55:17.245Z",
+ "updated": "2026-12-22",
  "cards": [
   {
    "id": "1510",
@@ -66,7 +66,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 18876,
-   "topLeft": 2432,
+   "topLeft": 2374,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -150,7 +150,7 @@
    "price": 5,
    "topPrize": 500,
    "topTotal": 11548,
-   "topLeft": 1534,
+   "topLeft": 1533,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -248,7 +248,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 2909,
-   "topLeft": 607,
+   "topLeft": 605,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -318,7 +318,7 @@
    "price": 1,
    "topPrize": 10,
    "topTotal": 189777,
-   "topLeft": 23417,
+   "topLeft": 23314,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -360,7 +360,7 @@
    "price": 5,
    "topPrize": 1000,
    "topTotal": 9031,
-   "topLeft": 4545,
+   "topLeft": 4533,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -472,7 +472,7 @@
    "price": 2,
    "topPrize": 100,
    "topTotal": 3793,
-   "topLeft": 2812,
+   "topLeft": 2799,
    "isNew": false,
    "closes": "2028-08-02",
    "claimBy": "2028-08-03",
@@ -2657,13 +2657,13 @@
    "top": "Match 5 + Powerball",
    "matrix": "5 from 69 + 1 from 26",
    "latest": {
-    "no": 65,
-    "date": "2026-12-20T02:59:00.000Z",
-    "jackpot": 34308204,
+    "no": 66,
+    "date": "2026-12-22T02:59:00.000Z",
+    "jackpot": 41425098,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 4,
+   "drawsWaited": 5,
    "lastWin": {
     "no": 61,
     "date": "2026-12-10T02:59:00.000Z",
@@ -2672,6 +2672,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 66,
+     "date": "2026-12-22T02:59:00.000Z",
+     "jackpot": 41425098,
+     "winners": 0
+    },
     {
      "no": 65,
      "date": "2026-12-20T02:59:00.000Z",
@@ -2976,12 +2982,6 @@
      "no": 15,
      "date": "2026-08-25T01:59:00.000Z",
      "jackpot": 42964223,
-     "winners": null
-    },
-    {
-     "no": 14,
-     "date": "2026-08-23T01:59:00.000Z",
-     "jackpot": 35947354,
      "winners": null
     }
    ]
