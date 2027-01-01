@@ -1,6 +1,6 @@
 {
  "source": "national-lottery",
- "fetchedAt": "2027-01-01T14:54:16.176Z",
+ "fetchedAt": "2027-01-01T23:32:55.815Z",
  "updated": "2026-12-31",
  "cards": [
   {
@@ -990,13 +990,13 @@
    "top": "Match 5 + 2 Lucky Stars",
    "matrix": "5 from 50 + 2 from 12",
    "latest": {
-    "no": 2011,
-    "date": "2026-12-29T20:45:00.000Z",
-    "jackpot": 14203500,
+    "no": 2012,
+    "date": "2027-01-01T20:45:00.000Z",
+    "jackpot": 24182050,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 1,
+   "drawsWaited": 2,
    "lastWin": {
     "no": 2010,
     "date": "2026-12-25T20:45:00.000Z",
@@ -1005,6 +1005,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 2012,
+     "date": "2027-01-01T20:45:00.000Z",
+     "jackpot": 24182050,
+     "winners": 0
+    },
     {
      "no": 2011,
      "date": "2026-12-29T20:45:00.000Z",
@@ -1660,13 +1666,13 @@
    "top": "Match 5 + Thunderball",
    "matrix": "5 from 39 + 1 from 14",
    "latest": {
-    "no": 4035,
-    "date": "2026-12-30T20:15:00.000Z",
+    "no": 4036,
+    "date": "2027-01-01T20:00:00.000Z",
     "jackpot": 500000,
     "prizeText": null,
     "winners": 0
    },
-   "drawsWaited": 5,
+   "drawsWaited": 6,
    "lastWin": {
     "no": 4030,
     "date": "2026-12-22T20:00:00.000Z",
@@ -1675,6 +1681,12 @@
    },
    "lookback": 48,
    "draws": [
+    {
+     "no": 4036,
+     "date": "2027-01-01T20:00:00.000Z",
+     "jackpot": 500000,
+     "winners": 0
+    },
     {
      "no": 4035,
      "date": "2026-12-30T20:15:00.000Z",
@@ -1978,12 +1990,6 @@
     {
      "no": 3985,
      "date": "2026-10-03T19:15:00.000Z",
-     "jackpot": 500000,
-     "winners": null
-    },
-    {
-     "no": 3984,
-     "date": "2026-10-02T19:00:00.000Z",
      "jackpot": 500000,
      "winners": null
     }
@@ -2330,8 +2336,8 @@
    "top": "Pick 5, match 5",
    "matrix": "5 picked from 50",
    "latest": {
-    "no": 2011,
-    "date": "2026-12-29T20:45:00.000Z",
+    "no": 2012,
+    "date": "2027-01-01T20:45:00.000Z",
     "jackpot": 1000000,
     "prizeText": null,
     "winners": 0
@@ -2340,6 +2346,12 @@
    "lastWin": null,
    "lookback": 48,
    "draws": [
+    {
+     "no": 2012,
+     "date": "2027-01-01T20:45:00.000Z",
+     "jackpot": 1000000,
+     "winners": 0
+    },
     {
      "no": 2011,
      "date": "2026-12-29T20:45:00.000Z",
@@ -2626,7 +2638,7 @@
      "no": 1964,
      "date": "2026-07-17T19:45:00.000Z",
      "jackpot": 1000000,
-     "winners": 0
+     "winners": null
     },
     {
      "no": 1963,
